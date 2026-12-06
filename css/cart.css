@@ -178,6 +178,12 @@ body {
   height: 70px;
   width: 70px;
 }
+.cart__table-img img {
+  width: 70px;
+  height: 70px;
+  -o-object-fit: cover;
+  object-fit: cover;
+}
 .cart__total {
   padding: 0 0.5em;
 }

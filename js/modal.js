@@ -1,3 +1,8 @@
+/*
+ * The product view: opens a poster full size with its details, zooms the
+ * photo under the pointer inside its frame, and closes on the close
+ * button, the backdrop or Escape.
+ */
 const productBgc = document.querySelector(".product__bgc");
 const menuItems = document.querySelector(".product");
 
@@ -10,24 +15,26 @@ function showMenuItems(item) {
         <img
           src="${item.img}"
           alt="${item.alt}"
-          class="product__img"
+          class="product__img print print--${item.shape}"
         />
   </div>
-  
+
     <div class="product__content container">
       <div>
+        <p class="product__category">${categoryLabel[item.category]}</p>
         <h2 class="product__title">${item.title}</h2>
         <h3 class="product__price">$${item.price}</h3>
       </div>
       <hr class="product__hr">
       <div class="product__description">
-    <p class="product__text">Brand: <span class="product__text-span">${item.brand}</span></p>
+    <p class="product__text">Size: <span class="product__text-span">${item.size}</span></p>
+    <p class="product__text">Photo: <span class="product__text-span">${item.photo}, ${item.licence}</span></p>
     <p class="product__text">Product Code: <span class="product__text-span">${item.code}</span></p>
-    <p class="product__text">Reward Points: <span class="product__text-span">${item.points}</span></p>
     <p class="product__text">Availability: <span class="product__text-span">${item.instock}</span></p>
       </div>
       <hr class="product__hr">
       <button class="product__button" type="button" onclick='addToCart(${item.id})'>Add To Cart</button>
+      <a class="product__credit" href="credits.html">Photo credits and licences</a>
 			<button class="product__close fa-solid fa-x" type="button" aria-label="Close product preview"></button>
     </div>
     </div>

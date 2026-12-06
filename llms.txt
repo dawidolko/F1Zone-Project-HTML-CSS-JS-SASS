@@ -1,10 +1,11 @@
 # F1Zone
 
-> F1Zone is an unofficial demo poster shop with invented race liveries, helmets and circuits, search, filters and a browser-side cart, built with HTML, CSS and JavaScript. Nothing here is for sale.
+> F1Zone is an unofficial demo poster shop with real race photography of cars, circuits and helmets from Wikimedia Commons under free licences, search, filters and a browser-side cart, built with HTML, CSS and JavaScript. Nothing here is for sale, and it is not affiliated with Formula 1, the FIA or any team.
 
 ## Pages
 
 - [Home](https://f1.dawidolko.pl/): Poster collections, bestsellers, product search and contact details.
+- [Photo credits](https://f1.dawidolko.pl/credits.html): Author, source, licence and changes for every photo on the site.
 
 ## Source
 
