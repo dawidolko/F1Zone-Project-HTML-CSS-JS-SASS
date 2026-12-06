@@ -327,6 +327,7 @@ body::-webkit-scrollbar-thumb:hover {
     display: flex;
     flex-direction: column;
     justify-content: end;
+    overflow: hidden;
   }
 
   &__img {

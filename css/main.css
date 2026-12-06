@@ -355,6 +355,7 @@ body {overflow-x:clip;
   display: flex;
   flex-direction: column;
   justify-content: end;
+  overflow: hidden;
 }
 .slider__img {
   padding: 4em 0 2em;
