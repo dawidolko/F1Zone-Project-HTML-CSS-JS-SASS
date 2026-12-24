@@ -50,6 +50,5 @@ Author: Dawid Olko. Licence: MIT, the same as the repository ([LICENSE](LICENSE)
 
 | Asset | Author | Source | Licence | Licence URL | What was changed | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| Oswald (web font) | The Oswald Project Authors | [github.com/googlefonts/OswaldFont](https://github.com/googlefonts/OswaldFont) | SIL OFL 1.1 | [OFL.txt](https://github.com/googlefonts/OswaldFont/blob/main/OFL.txt) | Latin subset as woff2 | 2026-11-06 |
-| Roboto (web font) | The Roboto Project Authors | [github.com/googlefonts/roboto-classic](https://github.com/googlefonts/roboto-classic) | SIL OFL 1.1 | [OFL.txt](https://github.com/googlefonts/roboto-classic/blob/main/OFL.txt) | Latin and Latin Extended subsets as woff2 | 2026-11-06 |
+| Saira (web font) | The Saira Project Authors | [github.com/Omnibus-Type/Saira](https://github.com/Omnibus-Type/Saira) | SIL OFL 1.1 | [OFL.txt](https://github.com/Omnibus-Type/Saira/blob/master/OFL.txt) |
 | Font Awesome Free (icon fonts) | Fonticons, Inc. | [fontawesome.com](https://fontawesome.com) | SIL OFL 1.1 for font files | [LICENSE.txt](https://github.com/FortAwesome/Font-Awesome/blob/6.x/LICENSE.txt) | Subset to the icons this site uses | 2026-11-06 |

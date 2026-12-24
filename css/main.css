@@ -89,7 +89,7 @@ ul {
 
 body {overflow-x:clip;
   font-size: 1.6rem;
-  font-family: "Roboto", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
 }
 
 .container {
@@ -220,7 +220,7 @@ body {overflow-x:clip;
 }
 .header__title {
   max-width: 6.2em;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   font-weight: 600;
   font-size: clamp(4.8rem, 6.6vw, 11rem);
   line-height: 1.06;
@@ -238,7 +238,7 @@ body {overflow-x:clip;
   border-radius: 4px;
   background-color: #ffffff;
   color: #101114;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   font-size: 1.9rem;
   font-weight: 500;
   transition:
@@ -252,7 +252,7 @@ body {overflow-x:clip;
 .header__note {
   max-width: 34em;
   margin-top: 1.1em;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
   line-height: 1.45;
   color: rgba(255, 255, 255, 0.86);
 }
@@ -264,7 +264,7 @@ body {overflow-x:clip;
   padding: 0.2em 0.6em;
   border-radius: 3px;
   background-color: rgba(8, 9, 12, 0.55);
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   color: #ffffff;
 }
 .header__credit a {
@@ -338,7 +338,7 @@ body {overflow-x:clip;
   background: linear-gradient(180deg, rgba(8, 9, 12, 0) 0%, rgba(8, 9, 12, 0.85) 100%);
 }
 .collection__heading {
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   font-size: 2.6rem;
   font-weight: 600;
   line-height: 1.1;
@@ -351,7 +351,7 @@ body {overflow-x:clip;
   border: 1px solid #ffffff;
   border-radius: 4px;
   color: #ffffff;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
   transition:
@@ -372,7 +372,7 @@ body {overflow-x:clip;
 }
 .slider__heading {
   text-align: center;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   font-size: 3rem;
 }
 .slider__gallery {
@@ -419,14 +419,14 @@ body {overflow-x:clip;
   text-align: center;
 }
 .slider__category {
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #666;
 }
 .slider__title {
   margin-top: 0.4rem;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   font-size: 1.9rem;
   font-weight: 500;
   line-height: 1.25;
@@ -475,7 +475,7 @@ body {overflow-x:clip;
 .cars__heading {
   text-transform: capitalize;
   font-size: 4rem;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   margin-bottom: 1em;
 }
 
@@ -506,7 +506,7 @@ body {overflow-x:clip;
   border-radius: 10px;
   color: #000;
   background-color: #d0dadd;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
   transition:
     background-color 0.3s ease,
     color 0.3s ease;
@@ -578,7 +578,7 @@ body {overflow-x:clip;
 .cars__category {
   margin-top: 1.4rem;
   padding: 0 1.2rem;
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #666;
@@ -592,7 +592,7 @@ body {overflow-x:clip;
   font-size: 1.9rem;
   font-weight: 500;
   line-height: 1.25;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
 }
 
 .cars__price {
@@ -614,7 +614,7 @@ body {overflow-x:clip;
   border-radius: 5px;
   color: #ffffff;
   background-color: #252525;
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   transition:
     background-color 0.3s ease,
     transform 0.3s ease;
@@ -691,13 +691,13 @@ body {overflow-x:clip;
 }
 .product__category {
   margin-bottom: 0.3em;
-  font-size: 1.2rem;
-  letter-spacing: 0.08em;
+  font-size: 1.35rem;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: #666;
 }
 .product__credit {
-  font-size: 1.3rem;
+  font-size: 1.5rem;
   color: #444;
   text-decoration: underline;
 }
@@ -712,7 +712,7 @@ body {overflow-x:clip;
   font-size: 2.6rem;
   line-height: 1.2;
   text-transform: uppercase;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
 }
 .product__price {
   font-size: 1.8rem;
@@ -754,7 +754,7 @@ body {overflow-x:clip;
   padding: 2em 0;
   background-color: #2d2d2d;
   overflow: hidden;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
 }
 .offer__body {
   display: flex;
@@ -829,7 +829,7 @@ body {overflow-x:clip;
   object-fit: cover;
 }
 .service__title {
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
 }
 .service__truck {
   scale: 1.7;
@@ -862,7 +862,7 @@ body {overflow-x:clip;
   align-items: center;
   gap: 0.2em;
   margin-bottom: 0.5em;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   font-size: 2rem;
   color: #ffffff;
 }
@@ -872,7 +872,7 @@ body {overflow-x:clip;
 .contact__logo-text {
   max-width: 250px;
   text-align: center;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
 }
 .contact__media {
   display: flex;
@@ -886,7 +886,7 @@ body {overflow-x:clip;
 }
 .contact__media-title {
   margin-bottom: 0.5em;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   font-size: 2.5rem;
 }
 .contact__media-icon {
@@ -902,12 +902,12 @@ body {overflow-x:clip;
 .contact__content-title {
   margin-bottom: 0.5em;
   font-size: 2rem;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   text-align: center;
 }
 .contact__content-icons {
   margin-bottom: 0.2em;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
   color: #ffffff;
 }
 .contact__content-icon {
@@ -918,7 +918,7 @@ body {overflow-x:clip;
 .contact__message-tel {
   display: none;
   color: #ca9635;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
 }
 
 .footer {
@@ -961,7 +961,7 @@ body {overflow-x:clip;
 }
 .cookie__text {
   margin-bottom: 1em;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
 }
 .cookie__btn {
   width: -moz-fit-content;
@@ -1061,7 +1061,7 @@ ul {
     top: -7px;
     width: 22px;
     height: 22px;
-    font-size: 1.2rem;
+    font-size: 1.5rem;
   }
   .collection {
     grid-template-columns: repeat(3, minmax(0, 360px));
@@ -1131,7 +1131,7 @@ ul {
   }
   .cars__filter-btn {
     padding: 0.7em 2em;
-    font-size: 1.4rem;
+    font-size: 1.5rem;
   }
   .cars__box:hover .cars__img {
     transform: scale(1.03);
@@ -1434,12 +1434,12 @@ textarea:focus-visible {
   max-width: 1200px;
 }
 .credits__heading {
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   font-size: 4rem;
   margin-bottom: 0.4em;
 }
 .credits__subheading {
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   font-size: 2.6rem;
   margin: 1.6em 0 0.5em;
 }
@@ -1466,7 +1466,7 @@ textarea:focus-visible {
   width: 100%;
   min-width: 760px;
   border-collapse: collapse;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
   line-height: 1.45;
 }
 .credits__table th,
@@ -1477,7 +1477,7 @@ textarea:focus-visible {
   vertical-align: top;
 }
 .credits__table th {
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   font-size: 1.5rem;
   font-weight: 500;
 }
@@ -1494,4 +1494,27 @@ textarea:focus-visible {
 }
 .credits__table tr:target {
   background-color: #fff6e0;
+}
+
+/* The type: one racing family, a little narrower in the headings; the small buttons keep the label and its icon on one line. */
+.header__title,
+.section__title,
+.offer__title,
+.product__title,
+.slider__title,
+h1,
+h2,
+h3 {
+  font-stretch: 88%;
+  font-weight: 700;
+  letter-spacing: -0.005em;
+}
+.product__title,
+.slider__title {
+  font-weight: 600;
+}
+[class*="cars__btn"] {
+  padding-inline: 0.7em;
+  font-size: 1.35rem;
+  white-space: nowrap;
 }

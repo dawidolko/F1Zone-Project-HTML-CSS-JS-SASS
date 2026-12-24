@@ -43,7 +43,7 @@ ul {
 
 body {
   font-size: 1.6rem;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
 }
 
 .container {
@@ -190,7 +190,7 @@ body {
 .cart__minus,
 .cart__plus {
   padding: 0.5em;
-  font-size: 1.2rem;
+  font-size: 1.4rem;
 }
 .cart__box {
   display: flex;
@@ -295,7 +295,7 @@ body {
   align-items: center;
   gap: 0.2em;
   margin-bottom: 0.5em;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   font-size: 2rem;
   color: #ffffff;
 }
@@ -316,7 +316,7 @@ body {
 }
 .contact__media-title {
   margin-bottom: 0.5em;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   font-size: 2.5rem;
 }
 .contact__media-icon {
@@ -332,7 +332,7 @@ body {
 .contact__content-title {
   margin-bottom: 0.5em;
   font-size: 2rem;
-  font-family: "Oswald", sans-serif;
+  font-family: "Saira", "Arial Narrow", sans-serif;
   text-align: center;
 }
 .contact__content-icon {
@@ -395,7 +395,7 @@ body {
     top: -7px;
     width: 22px;
     height: 22px;
-    font-size: 1.2rem;
+    font-size: 1.4rem;
   }
   .payment {
     width: 400px;
