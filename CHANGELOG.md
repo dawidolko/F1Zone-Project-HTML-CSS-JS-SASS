@@ -4,6 +4,14 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 
 ## Unreleased
 
+## 5.2 (2026-12-25)
+
+A more readable typeface and a description that search results show whole.
+
+- The shop is set in Saira, with larger small texts and buttons on one line.
+- The description of the page is short enough to be shown whole.
+- The support button hides while the accessibility panel is open, so the two no longer stand on each other.
+
 ## 5.1 (2026-12-07)
 
 F1 Zone swaps its artwork for licensed race photography, becomes an installable app with support links and gets a full SEO and accessibility pass.
