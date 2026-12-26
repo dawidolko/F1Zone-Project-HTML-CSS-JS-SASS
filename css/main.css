@@ -1,3 +1,10 @@
+/* Main styles of the site.
+   .skip-link: Skip link: hidden until keyboard focus, then pinned to the top.
+   .visually-hidden: Available to assistive technology and to crawlers, but not shown.
+   #main-content:focus: Target of the skip link, not a tab stop of its own.
+   .header__title: The type: one racing family, a little narrower in the headings; the small buttons keep the
+   label and its icon on one line. */
+
 *,
 *::after,
 *::before {
@@ -1356,11 +1363,6 @@ ul {
   }
 } /*# sourceMappingURL=main.css.map */
 
-/* -------------------------------------------------------------------------
-   Accessibility (WCAG 2.1 AA)
-   ------------------------------------------------------------------------- */
-
-/* Skip link: hidden until keyboard focus, then pinned to the top. */
 .skip-link {
   position: absolute;
   top: -100px;
@@ -1383,7 +1385,6 @@ ul {
   outline-offset: 2px;
 }
 
-/* Available to assistive technology and to crawlers, but not shown. */
 .visually-hidden {
   position: absolute !important;
   width: 1px;
@@ -1396,7 +1397,6 @@ ul {
   border: 0;
 }
 
-/* Target of the skip link, not a tab stop of its own. */
 #main-content:focus {
   outline: none;
 }
@@ -1422,9 +1422,6 @@ textarea:focus-visible {
   }
 }
 
-/* -------------------------------------------------------------------------
-   Photo credits page
-   ------------------------------------------------------------------------- */
 .credits {
   padding: 5em 0 6em;
   background-color: #f5f5f5;
@@ -1496,7 +1493,6 @@ textarea:focus-visible {
   background-color: #fff6e0;
 }
 
-/* The type: one racing family, a little narrower in the headings; the small buttons keep the label and its icon on one line. */
 .header__title,
 .section__title,
 .offer__title,

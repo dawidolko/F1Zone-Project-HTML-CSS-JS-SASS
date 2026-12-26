@@ -2,6 +2,8 @@
  * Support block (GitHub Sponsors, Buy Coffee) and the Install app button
  * at the top of the footer, in the F1Zone black and racing red. Kept out of
  * main.css, which is edited by hand.
+ * @media (max-width: 767px): On phones the cookie notice keeps its text clear of the floating buttons in the
+ * bottom-left corner.
  */
 .sk-support {
   --sk-fg: #ffffff;
@@ -156,7 +158,6 @@ html[data-pwa='ios'] .sk-support .sk-install {
   }
 }
 
-/* On phones the cookie notice keeps its text clear of the floating buttons in the bottom-left corner. */
 @media (max-width: 767px) {
   .cookie .cookie__box {
     padding-left: 76px;
